@@ -1,4 +1,4 @@
-### TCP/IP-verkot
+# TCP/IP-verkot
 Nykyisin lähes kaikki tietoverkot toimivat TCP/IP-protokollan varassa. Se on lyhenne sanoista Transmission Control Protocol / Internet Protocol. Liikenne internetissä liikkuu IP-osoitteen perusteella. Käyttäjät eivät kuitenkaan kirjoita osoitteita suoraan, vaan käyttävät koneiden nimiä. Yleensä nimi selviää hakukonetta, kuten Googlea tai Bingiä käyttämällä. DNS-palvelu (Domain Name Service vaihtaa nimen sitä vastaavaksi IP-osoitteeksi.
 
 ## IP-osoitteet
@@ -33,7 +33,7 @@ Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
 ## IPV4-osoitteet
 IPv4 osoitteessa on 32 bittiä. Osoite koostuu koneosasta (host) ja verkko-osasta (network). Teoriassa verkko-osassa voi olla 1-31 bittiä, mutta käytännössä raja yleensä vedetään 8 bitin välein, jolloin puhutaan luokallisista (class based) osoitteista. Reitittimissä ja operaattoreiden asiakasverkoissa käytetään yleensä luokattomia(Classless Inter Domain Routing, CIDR) osoitteita, joissa maski määritellään tarpeen mukaan.
 
-## Luokalliset IP-osoitteet
+### Luokalliset IP-osoitteet
 Luokka | Bittimaski | Desimaalimaski | Osoitealue | Osoitteita / verkko
 -- | -- | -- | -- | --
 A | /8 | 255.0.0.0 | 0.0.0.0 - 127.255.255.255 | 16 milj.
@@ -42,7 +42,7 @@ C | /24 | 255.255.255.0 | 192.0.0.0 - 223.255.255.255 | 256
 
 Näiden lisäksi on myös D- ja E-luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosoitteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239. E-luokka (Experimental), johon loput osoitteet kuuluvat, on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia.
 
-## Luokattomat osoitteet
+### Luokattomat osoitteet
 Luokallisia osoitteita käytettäessä konemäärät ovat joko liian suuria tai liian pieniä. Suuret osoitesarjat (A- ja B-luokat) voidaan jakaa pienempiin osiin, jolloin puhutaan aliverkottamisesta (subnetting) tai pieniä osoitesarjoja voi yhdistää suuremmaksi verkoksi yliverkottamalla (supernetting).
 
 Esimerkiksi jaetaan A-luokka kahdeksi n. 8 miljoonan koneen verkoksi
@@ -81,13 +81,13 @@ Sallitut oktetit ovat:
 * 252
 Lisäksi muissa kuin viimeisissä oktetissa voi käyttää 254 ja 255 arvoja.
 
-## Laitemäärän mitoitus
+### Laitemäärän mitoitus
 Konebittien määrä ratkaisee kuinka monta laitetta verkkoon mahtuu. Jos verkkobittejä on 8 (A-luokka) koneosoitteelle jää 24 bittiä. Osoitteita on silloin 224 kpl. Tässä tapauksessa n. 16 miljoonaa. Koneita verkossa voi kuitenkin olla vain 224 - 2 kpl, koska itse verkolle varataan osoite. Toinen osoite tarvitaan, kun halutaan lähettää sama viesti verkon kaikille koneille.
 
-# Verkon osoite
+#### Verkon osoite
 Verkon osoitteessa kaikki koneosan bitit ovat 0-bittejä. Esim. luokan verkon verkko-osoite on `192.168.253.0/24` Viimeinen oktetti on binäärilukuna `00000000` ja desimaalilukuna `0`.
 
-# Levitysosoite
+#### Levitysosoite
 Kaikille koneille osoitetut viestit lähetetään IP-osoitteeseen, jonka koneosan kaikki bitit ovat 1-bittejä. Luokan verkossa se on `192.168.253.255/24`, jossa viimeinen oktetti on binäärimuodossa `11111111` ja desimaalimuodossa 255. Tästä osoitteesta käytetään yleisesti nimitystä broadcast-osoite. Täsmällinen termi olisi suunnattu levitysosoite (directed broadcast). Tämän lisäksi puhutaan yleislevitysosoitteesta (broadcast address), jonka avulla lähetetään viesti kaikkien verkkojen kaikille koneille. Osoite on silloin `255.255.255.255`. Tällä osoitteella varustettua liikennettä ei saa päästää oman organisaation ulkopuolelle.
 
 Esimerkkejä seuraavassa taulukossa:
@@ -140,4 +140,7 @@ Interface: 172.30.96.1 --- 0x13
 `00000001` | 1 | 1
 `00000010` | 2 | 2
 `00000011` | 3 | 3
-`00001010` | 10
+`00001010` | 10 | A
+`00001011` | 11 | B
+`00001100` | 12 | C
+`00001111` | 15 | F
