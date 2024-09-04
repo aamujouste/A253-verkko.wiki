@@ -15,6 +15,11 @@ Kuljetuskerroksen porttinumero ja IP-osoite muodostavat yhdessä ns. **soketin (
 
 Liityntäkerroksen Ethernet-protokolla tarjoaa fyysiset MAC-osoitteet lähiverkkokäyttöön ja sen avulla varmistetaan, että vastaanotetut datapaketit ovat ehjiä.
 
-kuva!!!!
+![Kapselointi](https://github.com/user-attachments/assets/6960ea4c-9ff9-447c-bece-093813b17337)
 
 Kuvassa näkyy kapseloinnin periaate. Ethernet-kehys kuljettaa sisällään IP-pakettia, jonka sisällä on TCP-paketti, jonka sisällä taas sovelluksen protokolla, esim. http tai https. Jokainen kerros lisää dataan omat **otsakkeensa (header)** TCP-porttinumeron, IP IP-osoitteen ja verkkokortti MAC-osoitteen. Terminä kapselointi tarkoittaa sitä, että verkkokortti tutkii vain MAC-osoitteita, eikä ota kantaa IP-osoitteeseen tai porttinumeroihin. Tietokoneen tai aktiivilaitteen reititys tutkii vain IP-osoitteita jne.
+
+## Porttinumerot ja socketit
+Soketti (socket) tarkoittaa sananmukaisesti pistotulppaa. Töpseleissä on kaksi nastaa. Samoin tietoliikenneyhteys muodostuu kahden tiedon IP-osoitteen ja porttinumeron perusteella. Palvelinsovelluksilla on aina tietty kiinteä porttinumero. Esim. Web-sovellusten http:n porttinumero on 80, SQL Serverin 1433. Asiakasohjelma, kuten selain käyttää dynaamisia porttinumeroita, eli jotain vapaata numeroa, joka ei ole käytössä. Kun selain muodostaa yhteyden web-palvelimeen, sen IP-osoitteen ja TCP-porttinumeron `80` perusteella. Samalla se ilmoittaa oman IP-osoitteensa IP-datagrammissa ja sen portin numeron, johon haluaa ladata sivun TCP-segmentin lähettäjän porttinumeron avulla.
+
+Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja on käytösä. Palvelimen portit eli ns. kuuntelevat portit voi selvittää komennolla `netstat -a`.
