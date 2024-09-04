@@ -125,7 +125,21 @@ B | 172.16.0.0/16 - 172.31.0.0/16
 C | 192.168.0.0/24 - 192.168.255.0/24
 
 # Looginen ja fyysinen osoite
+Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
+![image](https://github.com/user-attachments/assets/ef88fdf3-1dd5-4c54-8fca-bbfaaee8e431)
 
+## Lähettäjä ja vastaanottaja samassa verkossa
+1. Verrataan omaa IP-osoitetta `192.168.253.100` ja maskia `/24` toisen koneen IP-osoitteeseen `192.168.253.110` ja omaan maskiin `/24`.
+2. Jos tuloksena on sama verkko-osa `192.168.253.0`, ollaan samassa verkossa, jolloin lähettäminen onnistuu suoraan.
+3. Selvitetään ARP-kyselyllä, mikä on vastaaottavan koneen fyysinen osoite.
+4. Lähetetään viesti saatuun fyysiseen osoitteeseen `84-a9-3e-8c-24-70`.
+
+## Lähettäjä ja vastaanottaja eri verkoissa
+1. Verrataan omaa IP-osoitetta `192.168.253.100` ja maskia `/24` toisen koneen IP-osoitteeseen `140.82.121.3` ja omaan maskiin `/24`.
+2. Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletysyhdyskäytävälle.
+3. Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite `192.168.253.1`.
+4. Kysytään ARP-kyselyllä reitittimen fyysinen osoite.
+5. Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen `c8-cb-b8-de-6b-00`.
 
 Tästä välistä puuttuu
 
@@ -173,3 +187,4 @@ Interface: 172.30.96.1 --- 0x13
 `00001011` | 11 | B
 `00001100` | 12 | C
 `00001111` | 15 | F
+`00011111` | 
