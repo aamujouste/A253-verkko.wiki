@@ -79,6 +79,7 @@ Sallitut oktetit ovat:
 * 240
 * 248
 * 252
+
 Lisäksi muissa kuin viimeisissä oktetissa voi käyttää 254 ja 255 arvoja.
 
 ### Laitemäärän mitoitus
@@ -97,6 +98,34 @@ IP-soite | Verkon osoite | Suunnattu levitysosoite
 172.18.64.1/16 | 172.18.0.0 | 172.18.255.255
 192.168.253.100/24 | 192.168.253.0 | 192.168.253.255
 83.38.132.1/30 | 83.38.132.0 | 83.38.132.3
+
+Taulukon kolmessa ensimmäisessä esimerkissä verkko- ja koneosan raja menee okteteittain. Viimeisessä on tehty maksimaalinen aliverkotus. Koneosaan jää ainoastaan 2 bittiä.
+
+* `00` verkko-osoite, 0 desimaalilukuna
+* `01` koneosoite, 1 desimaalilukuna
+* `10` koneosoite, 2 desimaalilukuna
+* `11` suunnattu levitysosoite, 3 desimaalilukuna
+
+![image](https://github.com/user-attachments/assets/ce7a0fd6-c7e3-4a78-bc69-f881189ff870)
+
+### Yliverkotus
+Yliverkotuksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisiinsa. Yleensä tätä tehdään C-luokkien osoitteilla. Esim. käytössä on 192.168.-alkuisia luokkia.
+
+192.168.0.0/24 ja 192.168.1.0/24 voidaan yhdistää toisiinsa pienentämällä maski 23 bittiin. Tällöin syntyy uusi verkko 192.168.0.0/23, jonka verkko-osoite on 192.168.0.0 ja levitysosoite 192.168.1.255. Tällöin saadaan aikaiseksi n. 500 koneen verkko. Jos bittimäärää maskissa pienennetään 22:en saadaan yhdistettyä 4 peräkkäistä verkkoa yhdeksi 1000 koneen verkoksi. 192.168.0.0, 192.168.1.0, 192.168.2.0 ja 192.168.3.0 osoitesarjat voidaan yhistää keskenään, jolloin saadaan verkko 192.168.0.0/22, jonka verkko-osoite on 192.168.0.0 ja levitysosoite on 192.168.3.255.
+
+> ⚠️ Yhdistäminen pitää aina aloittaa alusta eli esim. verkosta 192.168.0.0. Esim verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista. Suuremman osoitesarjan jakaminen pienempiin verkkoihin on paljon helpompaa. Yliverkotuksessa kannattaa käyttää verkkolaskinta, koska se estää väärien verkkojen yhdistämiset.
+
+## Julkiset ja yksityiset osoitteet
+Internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ja rekisteröitävä organisaatiolle. Julkisesti näkyvillä palvelimilla ja organisaation Internettiin yhdistävällä reitittimellä pitää olla tällainen julkinen (public) osoite. Organisaatioiden sisäisissä verkoissa sen sijaa käytetään yksityisiä (private) osoitteita, joita kukaan ei omista. Nämä osoittee muutetaan Internettiin suuntautuvassa liikenteessä julkisiksi osoitteiksi osoitteenkääntöpalvelun (NAT, Network Address Translation) avulla. Yksityisiä osoitteita kutsutaan myös Intranet-osoitteiksi. Käytettävissä olevat yksityisosoitteet ilmenevät seuraavasta taulukosta:
+
+Luokka | Sarjat
+-- | --
+A | 10.0.0.0/8
+B | 172.16.0.0/16 - 172.31.0.0/16
+C | 192.168.0.0/24 - 192.168.255.0/24
+
+# Looginen ja fyysinen osoite
+
 
 Tästä välistä puuttuu
 
