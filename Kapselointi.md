@@ -3,7 +3,7 @@ Tietoliikenteessä käytetään samanaikaisesti useita eri tiedonsiirtoon liitty
 
 ![TCP-IP-Pino](https://github.com/user-attachments/assets/2ddac4e3-e246-4f16-afb7-7160b0890c24)
 
-Edellisessä kuvassa näkyy TCP/IP-protokolapinon rakenne. Ylin kerros on ns. sovelluskerros, jossa toimivat palvelinohjelmistojen protokollat, kuten web:n **http** (HyperText Transfer Protocol) ja **https** (Secure HyperText Transfer Protocol). Tukihenkilö ei joudu ottamaan kantaa näiden protokollien toimintaan muuten kuin palomuurisääntöjen yhteydessä.
+Edellisessä kuvassa näkyy TCP/IP-protokolapinon rakenne. Ylin kerros on ns. sovelluskerros, jossa toimivat palvelinohjelmistojen protokollat, kuten web:n **http (HyperText Transfer Protocol)** ja **https (Secure HyperText Transfer Protocol)**. Tukihenkilö ei joudu ottamaan kantaa näiden protokollien toimintaan muuten kuin palomuurisääntöjen yhteydessä.
 
 Kuljetuskerroksella toimii kaksi protokollaa: **TCP (Transmission Control Protocol)** ja **UDP (User Datagram Protocol)**. Niiden tehtävänä on pilkkoa asiakkaan ja palvelimen välinen datavirta järkevän kokoisiin tiedonsiirtoyksiköihin (protocol data unit) eli ns. paketteihin (packet).
 
