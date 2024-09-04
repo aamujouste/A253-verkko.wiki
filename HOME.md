@@ -126,6 +126,7 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 
 # Looginen ja fyysinen osoite
 Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
+
 ![image](https://github.com/user-attachments/assets/ef88fdf3-1dd5-4c54-8fca-bbfaaee8e431)
 
 ## Lähettäjä ja vastaanottaja samassa verkossa
@@ -187,4 +188,4 @@ Interface: 172.30.96.1 --- 0x13
 `11110000` | 240 | F0
 `11111111` | 255 | FF
 
-> :bulb: Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmässä muodossa. Binääriluvut kantaluku 2, numerot 1 ja 0. Desimaaliluvut kantaluku 10, numerot 0-9, heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>0</sup> = 5
+> :bulb: Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmässä muodossa. Binääriluvut kantaluku 2, numerot 1 ja 0. Desimaaliluvut kantaluku 10, numerot 0-9, heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>2</sup> = 5 Kymmenjärjestelmässä lasketaan aivan samalla tavalla, esim. luku `123` on 3 x 10<sup>0</sup> + 2 x 10<sup>1</sup> + 1 x 10<sup>100</sup> eli 3 + 20 + 100. `10`<sub>x</sub> on desimaalilukuna 0 x 16<sup>0</sup> + 1 x 16<sup>1</sup> = 16
