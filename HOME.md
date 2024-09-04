@@ -55,14 +55,13 @@ Jaetaan verkko kahtia lisäämällä maskiin 1 bitti `10.0.0.0/9` ja uusi desima
 
 💡Oktetti (octet) tarkoittaa 8 bitin ryhmää. Tietoliikenteessä ei käytetä termiä tavu, koska tavu voi olla myös lyhyempi tai pidempi. Oktetti, jossa kaikki bitit ovat 1-bittejä on desimaalilukuna 255. Jos kaikki bitit ovat 0:a desimaaliarvo on 0.
 
-```shell
 Painoarvo | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0
 --| -- | -- | -- | -- | -- | -- | -- | -- 
-2:n potenssi | 2^7 | 26 | 25 | 24 | 23 | 22 | 21 | 20
+2:n potenssi | 2<sup>7 | 2<sup>6 | 2<sup>5 | 2<sup>4 | 2<sup>3 | 2<sup>2 | 2<sup>1 | 2<sup>0
 Desimaaliluku | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1
 Bittikuvio | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1
 Tulo | 128 | 0 | 0 | 16 | 0 | 0 | 0 | 1
-```
+
 
 
 
