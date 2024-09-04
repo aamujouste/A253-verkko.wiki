@@ -15,7 +15,7 @@ Kuljetuskerroksen porttinumero ja IP-osoite muodostavat yhdessä ns. **soketin (
 
 Liityntäkerroksen Ethernet-protokolla tarjoaa fyysiset MAC-osoitteet lähiverkkokäyttöön ja sen avulla varmistetaan, että vastaanotetut datapaketit ovat ehjiä.
 
-![Kapselointi](https://github.com/user-attachments/assets/6960ea4c-9ff9-447c-bece-093813b17337)
+![Kapselointi](https://github.com/user-attachments/assets/0d66cc3b-846f-490b-88bd-65f4b1f2a52c)
 
 Kuvassa näkyy kapseloinnin periaate. Ethernet-kehys kuljettaa sisällään IP-pakettia, jonka sisällä on TCP-paketti, jonka sisällä taas sovelluksen protokolla, esim. http tai https. Jokainen kerros lisää dataan omat **otsakkeensa (header)** TCP-porttinumeron, IP IP-osoitteen ja verkkokortti MAC-osoitteen. Terminä kapselointi tarkoittaa sitä, että verkkokortti tutkii vain MAC-osoitteita, eikä ota kantaa IP-osoitteeseen tai porttinumeroihin. Tietokoneen tai aktiivilaitteen reititys tutkii vain IP-osoitteita jne.
 
