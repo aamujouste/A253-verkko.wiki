@@ -141,11 +141,6 @@ Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää en
 4. Kysytään ARP-kyselyllä reitittimen fyysinen osoite.
 5. Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen `c8-cb-b8-de-6b-00`.
 
-Tästä välistä puuttuu
-
-
-
-
 ARP-kyselyiden vastaukset tallennetaan tietokoneen ARP-välimuistiin (ARP Cache) Windows-koneissa tietoa pidetään välimuistissa 4 minuuttia. Aktiivilaitteissa ARP-välimuisteissa yleensä puoli tuntia. ARP-välimuistin sisällön saa näkyviin komennolla `arp -a`
 ```shell
 C:\Users\aamu.jouste>arp -a
@@ -187,4 +182,9 @@ Interface: 172.30.96.1 --- 0x13
 `00001011` | 11 | B
 `00001100` | 12 | C
 `00001111` | 15 | F
-`00011111` | 
+`00011111` | 31 | 1F
+`00101111` | 47 | 2F
+`11110000` | 240 | F0
+`11111111` | 255 | FF
+
+> :bulb: Lukujärjestelmät mahdollistavat bittikuvioiden esittämisen lyhyemmässä muodossa. Binääriluvut kantaluku 2, numerot 1 ja 0. Desimaaliluvut kantaluku 10, numerot 0-9, heksadesimaaliluvut kantaluku 16, numerot 0 - F. `0101`<sub>b</sub> desimaalilukuna on 2<sup>0</sup> + 2<sup>0</sup> = 5
