@@ -59,3 +59,4 @@ Kuvassa NAPT-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanott
 | Alkuperäinen lähettäjä | Alkuperäinen vastaanottaja | Muutettu lähettäjä | Muutettu vastaanottaja |
 |---|---|---|---|
 192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.183.2 : 10001 | 135.181.140.230 : 447
+192.168.253.150 : 12550 | 135.181.140.230 : 447 | 83.138.183.2 : 10002 | 135.181.140.230 : 447
