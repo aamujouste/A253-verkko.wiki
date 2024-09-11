@@ -45,7 +45,7 @@ Jos tilanne on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen.
 `TIME_WAIT`-tila kertoo, että yhteyttä ollaan lopettamassa, mutta odotetaan vielä mahdollisesti puuttuvia paketteja.
 `CLOSE_WAIT`-tilassa on yhteyden aloittaja ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta. `LISTENING`kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
 
-![soketit](https://github.com/user-attachments/assets/ea714d92-7088-45de-bcf9-d0a611f0088b)
+![soketit](https://github.com/user-attachments/assets/2b5d5044-436b-4178-abb9-0be5841060d2)
 
 Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä kuljetusprotokolla (TCP tai UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli 10 000. Soketit esitetään usein muodossa _IP-osoite_`:`_porttinumero_.
 
