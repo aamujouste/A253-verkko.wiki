@@ -45,4 +45,4 @@ Jos tilanne on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen.
 `TIME_WAIT`-tila kertoo, että yhteyttä ollaan lopettamassa, mutta odotetaan vielä mahdollisesti puuttuvia paketteja.
 `CLOSE_WAIT`-tilassa on yhteyden aloittaja ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta. `LISTENING`kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
 
-![Soketit](https://github.com/user-attachments/assets/9ce6afd4-55d1-49ac-b441-ace4598c2345)
+![soketit](https://github.com/user-attachments/assets/ea714d92-7088-45de-bcf9-d0a611f0088b)
