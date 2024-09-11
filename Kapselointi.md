@@ -44,3 +44,5 @@ Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja
 Jos tilanne on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen.
 `TIME_WAIT`-tila kertoo, että yhteyttä ollaan lopettamassa, mutta odotetaan vielä mahdollisesti puuttuvia paketteja.
 `CLOSE_WAIT`-tilassa on yhteyden aloittaja ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta. `LISTENING`kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
+
+![Soketit](https://github.com/user-attachments/assets/9ce6afd4-55d1-49ac-b441-ace4598c2345)
