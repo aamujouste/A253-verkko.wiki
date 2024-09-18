@@ -86,4 +86,4 @@ exit            - exit the program
 
 ![DNSForward](https://github.com/user-attachments/assets/8b85f6e2-9c48-4450-a29e-9e47cdf067c4)
 
-Koneen asetuksissa on määritelty käytettävissä olevay DNS-palvelimet. Yleensä ne ovat AD-integroidut oman sisäverkon DNS-palvelimet. Niiden tehtävänä on vastata oman ogranisaation koneita koiskeviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaattorin DNS-palvelimille. Niiden välimuistista teito löytyy suurella todennäköisyydellä Jos tietoa ei saada, kysytään osoitetta juuitason palvelimilta. 
+Koneen asetuksissa on määritelty käytettävissä olevay DNS-palvelimet. Yleensä ne ovat AD-integroidut oman sisäverkon DNS-palvelimet. Niiden tehtävänä on vastata oman ogranisaation koneita koiskeviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaattorin DNS-palvelimille. Niiden välimuistista teito löytyy suurella todennäköisyydellä Jos tietoa ei saada, kysytään osoitetta juuitason palvelimilta.
