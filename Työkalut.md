@@ -139,4 +139,22 @@ NETSTAT [-a] [-b] [-e] [-f] [-i] [-n] [-o] [-p proto] [-r] [-s] [-t] [-x] [-y] [
 ## IPCONFIG (Windows)/IFCONFIG (Linux)
 Näyttää koneen käytössä olevat asetukset. Jos ne on saatu DHCP-palvelimelta, ne voidaan vaihtaa pääkäyttäjätilassa (run as administrator).
 
-`ipconfig /all` näyttää kaikkien verkkokorttien asetukset, myös virtuaalikorttien. `ipconfig /release` poistaa DHCP-palvelimelta saadut asetukset käytöstä. `ipconfig /renew` pyttää palvelimelta uudet asetukset. 
+`ipconfig /all` näyttää kaikkien verkkokorttien asetukset, myös virtuaalikorttien. `ipconfig /release` poistaa DHCP-palvelimelta saadut asetukset käytöstä. `ipconfig /renew` pyttää palvelimelta uudet asetukset.
+
+## TRACERT
+Selvittää kahden koneen välillä olevat reitittimet.
+```
+PS C:\Users\adm> tracert www.raseko.fi
+
+Tracing route to fi-rantala.seravo.com [135.181.140.230]
+over a maximum of 30 hops:
+
+  1    <1 ms    <1 ms    <1 ms  192.168.253.1
+  2    <1 ms    <1 ms    <1 ms  192.168.66.1
+  3     2 ms     1 ms     2 ms  62-183-143-129.co.dnainternet.fi [62.183.143.129]
+  4     2 ms     1 ms     2 ms  inet-sr2x.o.dnaip.fi [62.78.106.251]
+  5     4 ms     4 ms     4 ms  dna.ficix1.ficix.fi [193.110.226.20]
+  6     5 ms     5 ms     5 ms  hetzner.ficix1.ficix.fi [193.110.226.44]
+  7     5 ms     5 ms     5 ms  core31.hel1.hetzner.com [213.239.224.38]
+  8     5 ms     5 ms     5 ms  hel1-dc3-ex9k1.hetzner.com [213.239.224.126]
+```
