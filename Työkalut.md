@@ -158,3 +158,4 @@ over a maximum of 30 hops:
   7     5 ms     5 ms     5 ms  core31.hel1.hetzner.com [213.239.224.38]
   8     5 ms     5 ms     5 ms  hel1-dc3-ex9k1.hetzner.com [213.239.224.126]
 ```
+Kuvasta nähdään, että ensimmäinen reititin on koneen oletusyhdyskäytävä (default gateway) `192.168.253.1`, josta liike menee edelleen Rasekon sisäverkon reitittimelle `192.168.66.1`. Seuraava IP-osoite on julkinen ja laitteella on myös nimi, joka kertoo sen kuuluvan DNA:lle. **FICIX** (Finnish Internet Exchange) on suomalaisten internetoperaattoreiden omistama yritys, joka huolehtii operaattoriverkkojen välisestä reitityksestä. 
