@@ -176,6 +176,7 @@ Merkintä `0.0.0.0` tarkoittaa mitä tahansa verkkoa tai maskia, jota ei ole eri
 ## ARP
 `arp -a`-komennolla nähdään onko saatu vastaus MAC-osoitetta koskevaan kyselyyn. Jos oman lähiverkon IP-osoitetta vastaavaa MAC-osoitetta ei ole näkyvissä, syynä on yleensä se, että kone ei ole päällä tai fyysinen yhteys on poikki.
 
+```
 C:\Windows\System32>arp -a
 
 Interface: 192.168.253.100 --- 0xa
@@ -184,6 +185,7 @@ Interface: 192.168.253.100 --- 0xa
   192.168.253.101       84-a9-3e-8c-21-1b     dynamic
   192.168.253.102       84-a9-3e-8c-24-89     dynamic
   192.168.253.103       84-a9-3e-8c-24-c1     dynamic
+```
 Ensimmäisellä rivillä on reitittimen 192.168.253.1 MAC-osoite. Tästä tiedetään, että yhteys on kunnossa. Muiden kuin oman verkon koneiden liikenteen kuuluu mennä tämän osoitteen kautta. Oman verkon koneiden MAC-osoitteiden pitää näkyä.
 
 ⚠️ Windows-koneessa ARP-välimuisti tyhjennetään 4 min välein. Jos halutaan tutkia vastaako kone ARP-kyselyihin, kannattaa ensin tehdä PING-testi ja katsoa vasta sen jälkeen ARP-taulua.
