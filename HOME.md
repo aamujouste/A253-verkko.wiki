@@ -127,7 +127,7 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 # Looginen ja fyysinen osoite
 Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
 
-![image](https://github.com/user-attachments/assets/ef88fdf3-1dd5-4c54-8fca-bbfaaee8e431)
+![IP-osoitteet](https://github.com/user-attachments/assets/1a97e4c2-119d-4fcb-ab70-a6a31e9f7f80)
 
 ## Lähettäjä ja vastaanottaja samassa verkossa
 1. Verrataan omaa IP-osoitetta `192.168.253.100` ja maskia `/24` toisen koneen IP-osoitteeseen `192.168.253.110` ja omaan maskiin `/24`.
