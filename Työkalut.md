@@ -186,6 +186,6 @@ Interface: 192.168.253.100 --- 0xa
   192.168.253.102       84-a9-3e-8c-24-89     dynamic
   192.168.253.103       84-a9-3e-8c-24-c1     dynamic
 ```
-Ensimmäisellä rivillä on reitittimen 192.168.253.1 MAC-osoite. Tästä tiedetään, että yhteys on kunnossa. Muiden kuin oman verkon koneiden liikenteen kuuluu mennä tämän osoitteen kautta. Oman verkon koneiden MAC-osoitteiden pitää näkyä.
+Ensimmäisellä rivillä on reitittimen `192.168.253.1` MAC-osoite. Tästä tiedetään, että yhteys on kunnossa. Muiden kuin oman verkon koneiden liikenteen kuuluu mennä tämän osoitteen kautta. Oman verkon koneiden MAC-osoitteiden pitää näkyä.
 
-⚠️ Windows-koneessa ARP-välimuisti tyhjennetään 4 min välein. Jos halutaan tutkia vastaako kone ARP-kyselyihin, kannattaa ensin tehdä PING-testi ja katsoa vasta sen jälkeen ARP-taulua.
+|⚠️ Windows-koneessa ARP-välimuisti tyhjennetään 4 min välein. Jos halutaan tutkia vastaako kone ARP-kyselyihin, kannattaa ensin tehdä PING-testi ja katsoa vasta sen jälkeen ARP-taulua.
