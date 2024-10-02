@@ -28,7 +28,7 @@ Connection-specific DNS Suffix  . : starasoft.intra
 ```
 
 Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
-![image](https://github.com/user-attachments/assets/5e8c2dd3-081a-4013-92bc-68bb3bd4bcda)
+![Koulun palvelimet](https://github.com/user-attachments/assets/4db1b776-4b54-4e61-bbc6-5baca76ffcfd)
 
 ## IPV4-osoitteet
 IPv4 osoitteessa on 32 bittiä. Osoite koostuu koneosasta (host) ja verkko-osasta (network). Teoriassa verkko-osassa voi olla 1-31 bittiä, mutta käytännössä raja yleensä vedetään 8 bitin välein, jolloin puhutaan luokallisista (class based) osoitteista. Reitittimissä ja operaattoreiden asiakasverkoissa käytetään yleensä luokattomia(Classless Inter Domain Routing, CIDR) osoitteita, joissa maski määritellään tarpeen mukaan.
