@@ -13,6 +13,7 @@ Silloin, kun joudutaan tekemään suuri määrä muutoksia, kannattaa käyttää
 Käyttäjien luonti CSV-tiedoston perusteella:
 
 ´´´powershell
+
 #LISÄTÄÄN UUSIA AD-KÄYTTÄJIÄ CSV-TIEDOSTOSTA
 
 # Tiedoston polku, josta käyttäjätiedot löytyvät
