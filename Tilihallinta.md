@@ -54,6 +54,7 @@ $Ryhmä = "Johto"
 $Lista = Import-Csv -Path $Tiedosto -Delimiter ";" -Encoding Default
 
 # Laskuri joka näyttää lisättyjen jäsenten määrän
+# Koska Add-GroupMember ei tue putkitusta
 $Laskuri = 0
 
 # Putkitetaan lista ryhmän jäseneksi käyttämällä foreach-silmukkaa
@@ -68,4 +69,4 @@ $Ilmoitus = "Ryhmään " + $Ryhmä + " lisättiin " + $Laskuri + " uutta jäsent
 Write-Warning $Ilmoitus
 ```
 
-> 💡 Esimerkki ""skriptien"" ja CSV-tiedostot löytyvät Code-sivulta.
+> 💡 Esimerkki **skriptien** ja CSV-tiedostot löytyvät Code-sivulta.
