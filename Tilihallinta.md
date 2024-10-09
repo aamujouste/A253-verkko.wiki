@@ -29,7 +29,7 @@ $Salasana = ConvertTo-SecureString -String "Q2werty7" -AsPlainText -Force
 $Käyttäjälista | New-ADUser -AccountPassword $Salasana -ChangePasswordAtLogon 1 -Enabled 1
 ```
 
-### Käyttäjätilien dokumentointi CSV-tiedoston
+### Käyttäjätilien dokumentointi CSV-tiedostoon:
 ```powershell
 # Luetaan AD:n käyttäjätilit ja tallennetaan CSV-tiedostoksi
 # ===========================================================
@@ -41,7 +41,7 @@ $Tiedosto = "C:\Users\Administrator\Documents\Kaikkikäyttäjät2.csv"
 Get-ADUser -Filter * -Properties Description | Export-Csv -Path $Tiedosto -Delimiter ";" -Encoding Unicode
 ```
 
-### Käyttäjien lisääminen ryhmään
+### Käyttäjien lisääminen ryhmään:
 ```powershell
 # LISÄÄ KÄYTTÄJÄT RYHMÄÄN CSV-TIEDOSTOON
 # ======================================
