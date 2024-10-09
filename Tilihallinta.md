@@ -29,3 +29,4 @@ $Salasana = ConvertTo-SecureString -String "Q2werty7" -AsPlainText -Force
 $Käyttäjälista | New-ADUser -AccountPassword $Salasana -ChangePasswordAtLogon 1 -Enabled 1
 ´´´
 
+### Käyttäjätilien dokumentointi CSV-tiedoston
