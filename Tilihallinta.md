@@ -12,7 +12,7 @@ Silloin, kun joudutaan tekemään suuri määrä muutoksia, kannattaa käyttää
 
 Käyttäjien luonti CSV-tiedoston perusteella:
 
-´´´ powershell
+``` powershell
 
 #LISÄTÄÄN UUSIA AD-KÄYTTÄJIÄ CSV-TIEDOSTOSTA
 
@@ -27,6 +27,6 @@ $Salasana = ConvertTo-SecureString -String "Q2werty7" -AsPlainText -Force
 
 # Putkitetaan lista käyttäjienluontikomennolle
 $Käyttäjälista | New-ADUser -AccountPassword $Salasana -ChangePasswordAtLogon 1 -Enabled 1
-´´´
+```
 
 ### Käyttäjätilien dokumentointi CSV-tiedoston
