@@ -67,3 +67,5 @@ $Ilmoitus = "Ryhmään " + $Ryhmä + " lisättiin " + $Laskuri + " uutta jäsent
 
 Write-Warning $Ilmoitus
 ```
+
+> 💡 Esimerkki ""skriptien"" ja CSV-tiedostot löytyvät Code-sivulta.
